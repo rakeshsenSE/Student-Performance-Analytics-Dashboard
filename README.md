@@ -3,7 +3,8 @@
 A dynamic, interactive **Data-Driven Web Application** built using **Streamlit**, **Pandas**, and **NumPy**. This dashboard generates synthetic student data and provides deep insights into performance metrics, correlations between study habits and CGPA, and departmental comparisons.
 
 ## 🚀 Live Demo
-🔗 **[Insert Your Streamlit Live Link Here:https://student-performance-analytics-dashboard-ju4hpmcv9ah2lpdkmaczlq.streamlit.app/]** *(Note: Replace this with your actual deployed app link once done!)*
+🔗 **[Insert Your Streamlit Live Link Here:https://student-performance-analytics-dashboard-app.streamlit.app/]
+** *(Note: Replace this with your actual deployed app link once done!)*
 
 ---
 
